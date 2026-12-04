@@ -1,0 +1,14 @@
+K8 CAPSTONE SETTINGS
+Student: Kumar Pratyush
+University roll number: 2501630008
+K: 08 (last two digits)
+K mod 3: 2 -> duplicate-label warning in assembler.py
+K mod 4: 0 -> box width 16 pixels (one 16-bit screen word per row)
+Starting row: 8
+Height: 20 rows
+Starting screen address: 16384 + (32 * 8) = 16640
+Screen word stride: 32 addresses per row
+
+The supplied archive did not contain Add.asm, Max.asm, Rect.asm, Pong.asm,
+or the official CPU/Memory/Computer test suites. Those tests must be run
+with the course's official Nand2Tetris files/tools; no test pass is claimed.
